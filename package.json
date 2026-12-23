@@ -48,7 +48,7 @@
 		"d3-shape": "^3.2.0",
 		"date-fns": "^4.1.0",
 		"docx": "^9.6.1",
-		"drizzle-orm": "^0.45.1",
+		"drizzle-orm": "^0.45.4",
 		"layercake": "^10.0.2",
 		"lucia": "^3.2.2",
 		"pptxgenjs": "^4.0.1",
